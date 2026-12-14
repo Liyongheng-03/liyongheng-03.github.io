@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Yongheng Li is a master’s student in Artificial Intelligence at Yunnan University, researching spatial transcriptomics and embodied AI.">
+  <title>Yongheng Li | Research &amp; Projects</title>
+  <link rel="icon" href="./assets/mark.png">
+  <link rel="preload" href="./assets/outfit.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./assets/site.css">
+  <script src="./assets/site.js" defer></script>
+  <script src="./assets/background.js" defer></script>
+</head>
+<body>
+  <canvas id="ambient-field" aria-hidden="true"></canvas>
+  <a class="skip-link" href="#about">Skip to content</a>
+  <div class="reading-progress" aria-hidden="true"></div>
+  <header class="site-header">
+    <nav class="main-nav glass" aria-label="Main navigation">
+      <span class="nav-indicator" aria-hidden="true"></span>
+      <a href="#about" aria-current="location">About</a>
+      <a href="#research-heading">Research</a>
+      <a href="#experience">Experience</a>
+      <a href="#embodied-heading">Embodied AI</a>
+      <a href="#projects-heading">Projects</a>
+    </nav>
+    <button class="theme-toggle glass" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+      <span class="theme-icon" aria-hidden="true"></span>
+    </button>
+  </header>
+
+  <main class="shell">
+    <section class="profile" id="about" aria-labelledby="profile-name">
+      <aside class="profile-visual">
+        <div class="portrait">
+          <img src="./assets/portrait.webp" width="800" height="800" alt="Portrait of Yongheng Li">
+          <nav class="profile-links glass" aria-label="Profile links">
+            <a href="https://github.com/Liyongheng-03">GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://orcid.org/0009-0005-4473-6276">ORCID <span aria-hidden="true">↗</span></a>
+          </nav>
+        </div>
+        <a class="profile-handle" href="https://github.com/Liyongheng-03">@Liyongheng-03</a>
+      </aside>
+      <div class="biography">
+        <div class="profile-name"><h1 id="profile-name">Yongheng Li</h1></div>
+        <p>I am a master’s student in Artificial Intelligence at <a class="university-link" href="https://www.ynu.edu.cn/"><img src="./assets/ynu-emblem.png" width="24" height="24" alt="">Yunnan University</a>. My research spans <a href="#research-heading">spatial transcriptomics</a> and <a href="#embodied-heading">embodied AI</a>.</p>
+        <p>In spatial transcriptomics, I work on methods for identifying cell types, tracing cell boundaries, and generating spatial gene expression from histology images.</p>
+        <p>My current projects include <a href="#paper-tracest" data-show-paper>TraceST</a>, <a href="#paper-hinge" data-show-paper>HINGE</a>, and <a href="#paper-spacut" data-show-paper>SpaCut</a>. I also have two embodied AI preprints coming to arXiv.</p>
+      </div>
+    </section>
+
+    <section class="reading-section" aria-labelledby="news-heading">
+      <h2 id="news-heading">News</h2>
+      <ul class="news-list">
+        <li><span class="row-meta">Upcoming</span><span>Two <a href="#embodied-heading">embodied AI</a> preprints are forthcoming on arXiv.</span></li>
+        <li><time class="row-meta" datetime="2026-10-29">Oct 2026</time><span><a href="#paper-spacut" data-show-paper>SpaCut</a> published in <i>Advanced Science</i>.</span></li>
+        <li><time class="row-meta" datetime="2026">2026</time><span><a href="#paper-hinge" data-show-paper>HINGE</a> published in the CVPR 2026 proceedings.</span></li>
+      </ul>
+    </section>
+
+    <section class="reading-section" aria-labelledby="research-heading">
+      <div class="section-line">
+        <h2 id="research-heading">Publications</h2>
+        <a class="section-link" href="https://orcid.org/0009-0005-4473-6276">ORCID <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="paper-filters glass" role="group" aria-label="Filter publications" hidden>
+        <button type="button" data-filter="all" aria-pressed="true">All <span>3</span></button>
+        <button type="button" data-filter="annotation" aria-pressed="false">Cell annotation <span>1</span></button>
+        <button type="button" data-filter="expression" aria-pressed="false">Gene expression <span>1</span></button>
+        <button type="button" data-filter="segmentation" aria-pressed="false">Segmentation <span>1</span></button>
+      </div>
+      <p class="sr-only" id="paper-status" role="status"></p>
+      <div class="publication-list">
+        <article class="paper-row hover-row" id="paper-tracest" data-topic="annotation">
+          <a class="paper-figure" href="./assets/art/tracest-framework.webp" data-figure data-figure-title="TraceST framework" aria-label="Enlarge the TraceST framework">
+            <img src="./assets/art/tracest-framework.webp" width="2650" height="1260" alt="TraceST architecture showing reference-conditioned style transfer, trust-guided label curation, and spatial annotation">
+            <span aria-hidden="true">⤢</span>
+          </a>
+          <div class="paper-body">
+            <h3><a href="https://github.com/wenwenmin/TraceST">TraceST: Reference-Conditioned Style Transfer with Trust-Guided Label Curation for Single-Cell Spatial Transcriptomics Annotation</a> <span class="venue">AAAI 2027</span></h3>
+            <p class="paper-note">Venue listed in the project’s citation.</p>
+            <p>Transfers cell-type labels from single-cell references to spatial data using reference-conditioned style transfer and neighborhood evidence.</p>
+            <div class="paper-links">
+              <a href="https://github.com/wenwenmin/TraceST">Code <span aria-hidden="true">↗</span></a>
+              <a href="https://doi.org/10.5281/zenodo.20608538">Dataset <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="paper-row hover-row" id="paper-hinge" data-topic="expression">
+          <a class="paper-figure" href="./assets/art/hinge-framework.webp" data-figure data-figure-title="HINGE framework" aria-label="Enlarge the HINGE framework">
+            <img src="./assets/art/hinge-framework.webp" width="2167" height="932" alt="HINGE architecture for conditioning a single-cell foundation model on histology images">
+            <span aria-hidden="true">⤢</span>
+          </a>
+          <div class="paper-body">
+            <h3><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Fang_Adapting_a_Pre-trained_Single-Cell_Foundation_Model_to_Spatial_Gene_Expression_CVPR_2026_paper.html">Adapting a Pre-trained Single-Cell Foundation Model to Spatial Gene Expression Generation from Histology Images</a> <span class="venue published">CVPR 2026</span></h3>
+            <p class="paper-authors">Donghai Fang, <strong>Yongheng Li</strong>, Zhen Wang, Yuansong Zeng, Wenwen Min</p>
+            <p>HINGE adapts a pre-trained single-cell foundation model to generate spatial gene expression from histology images.</p>
+            <div class="paper-links">
+              <a href="https://openaccess.thecvf.com/content/CVPR2026/html/Fang_Adapting_a_Pre-trained_Single-Cell_Foundation_Model_to_Spatial_Gene_Expression_CVPR_2026_paper.html">Paper <span aria-hidden="true">↗</span></a>
+              <a href="https://arxiv.org/abs/2603.19766">arXiv <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/donghaifang/HINGE">Code <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="paper-row hover-row" id="paper-spacut" data-topic="segmentation">
+          <a class="paper-figure" href="./assets/art/spacut-framework.webp" data-figure data-figure-title="SpaCut framework" aria-label="Enlarge the SpaCut framework">
+            <img src="./assets/art/spacut-framework.webp" width="1784" height="1209" alt="SpaCut architecture combining a gene expression map and nuclear morphology for cell segmentation">
+            <span aria-hidden="true">⤢</span>
+          </a>
+          <div class="paper-body">
+            <h3><a href="https://doi.org/10.1002/advs.78423">SpaCut: Transcript-Aware Morphology Fusion for Robust Cell Segmentation in Subcellular Spatial Transcriptomics</a> <span class="venue published">Advanced Science 2026</span></h3>
+            <p class="paper-authors"><strong>Yongheng Li</strong>, Fangfang Zhu, Wenwen Min</p>
+            <p>Combines spatial transcript information with nuclear morphology to trace cell boundaries at subcellular resolution.</p>
+            <div class="paper-links">
+              <a href="https://doi.org/10.1002/advs.78423">Paper <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/wenwenmin/SpaCut">Code <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="reading-section experience" id="experience" aria-labelledby="experience-heading">
+      <h2 id="experience-heading">Experience</h2>
+      <ul class="experience-list">
+        <li class="experience-row">
+          <img src="./assets/magic-cube-robotics.png" width="131" height="131" alt="">
+          <div class="experience-details">
+            <h3 lang="zh-CN">深圳美丽魔方机器人有限公司</h3>
+            <p>Embodied AI Algorithm Intern</p>
+            <ul class="experience-projects">
+              <li>Visual Target-Guided Multi-Task VLA Algorithms</li>
+              <li>VLA Policy Augmented with Action History</li>
+            </ul>
+          </div>
+          <div class="experience-date row-meta"><time datetime="2026-10">Oct 2026</time> – Present</div>
+        </li>
+        <li class="experience-row">
+          <img src="./assets/digital-china.png" width="75" height="55" alt="">
+          <div class="experience-details">
+            <h3 lang="zh-CN">北京神州数码有限公司</h3>
+            <p>Embodied AI Algorithm Intern</p>
+            <ul class="experience-projects">
+              <li>Autonomous Coffee Robot Manipulation with RGB-D Vision and MoveIt 2/MTC</li>
+              <li>Long-Horizon Coffee Cup Manipulation on PIPER-X with π0.5</li>
+            </ul>
+          </div>
+          <div class="experience-date row-meta"><time datetime="2026-07">Jul 2026</time> – <time datetime="2026-10">Oct 2026</time></div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="reading-section projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects</h2>
+      <p class="project-description">Selected work in spatial omics and embodied AI.</p>
+      <ul class="project-list" id="project-list">
+        <li class="hover-row"><a href="#paper-tracest" data-show-paper>
+          <span class="project-identity"><img src="./assets/art/tracest-framework.webp" alt=""><span class="project-title">TraceST</span></span>
+          <span class="project-topic">Cell-type annotation</span>
+          <span class="project-venue">AAAI 2027</span>
+          <span class="arrow" aria-hidden="true">↖</span>
+        </a></li>
+        <li class="hover-row"><a href="#paper-hinge" data-show-paper>
+          <span class="project-identity"><img src="./assets/art/hinge-framework.webp" alt=""><span class="project-title">HINGE</span></span>
+          <span class="project-topic">Spatial gene expression generation</span>
+          <span class="project-venue">CVPR 2026</span>
+          <span class="arrow" aria-hidden="true">↖</span>
+        </a></li>
+        <li class="hover-row"><a href="#paper-spacut" data-show-paper>
+          <span class="project-identity"><img src="./assets/art/spacut-framework.webp" alt=""><span class="project-title">SpaCut</span></span>
+          <span class="project-topic">Cell segmentation</span>
+          <span class="project-venue">Advanced Science</span>
+          <span class="arrow" aria-hidden="true">↖</span>
+        </a></li>
+        <li class="hover-row"><a href="#paper-embodied">
+          <span class="project-identity"><img src="./assets/art/embodied-framework.webp" alt=""><span class="project-title">History-Conditioned VLA</span></span>
+          <span class="project-topic">Embodied AI</span>
+          <span class="project-venue">arXiv forthcoming</span>
+          <span class="arrow" aria-hidden="true">↘</span>
+        </a></li>
+      </ul>
+    </section>
+
+    <section class="reading-section embodied" aria-labelledby="embodied-heading">
+      <div class="section-line">
+        <h2 id="embodied-heading">Embodied AI</h2>
+      </div>
+      <div class="embodied-papers">
+        <article class="paper-row hover-row" id="paper-embodied">
+          <a class="paper-figure" href="./assets/art/embodied-framework.webp" data-figure data-figure-title="History-Conditioned VLA framework" aria-label="Enlarge the History-Conditioned VLA framework">
+            <img src="./assets/art/embodied-framework.webp" width="2560" height="1440" alt="Overall flow-based VLA architecture and a detailed view of its history-conditioned gated residual adapter">
+            <span aria-hidden="true">⤢</span>
+          </a>
+          <div class="paper-body">
+            <h3>History-Conditioned Gated Residual Adaptation for Flow-Based VLA <span class="venue">arXiv forthcoming</span></h3>
+            <p>Uses a history encoder and a gated residual adapter to condition a flow-based vision-language-action model on executed actions.</p>
+            <!-- Add the arXiv abstract link here when the preprint is public. -->
+          </div>
+        </article>
+        <p class="embodied-note">A second embodied AI preprint is also forthcoming on arXiv.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="landscape-footer">
+    <div class="footer-inner">
+      <span class="footer-name">Yongheng Li</span>
+      <div class="footer-links">
+        <a href="https://github.com/Liyongheng-03">GitHub <span aria-hidden="true">↗</span></a>
+        <a href="https://orcid.org/0009-0005-4473-6276">ORCID <span aria-hidden="true">↗</span></a>
+      </div>
+      <span>Yunnan University</span>
+    </div>
+  </footer>
+  <a class="back-to-top glass" href="#about" aria-label="Back to top" hidden>↑</a>
+
+  <dialog class="figure-dialog" aria-labelledby="figure-title">
+    <form method="dialog"><button type="submit" aria-label="Close framework figure">×</button></form>
+    <img alt="">
+    <div class="figure-footer">
+      <p id="figure-title">Framework figure</p>
+      <a class="figure-original" target="_blank" rel="noopener">Open full size <span aria-hidden="true">↗</span></a>
+    </div>
+  </dialog>
+</body>
+</html>
