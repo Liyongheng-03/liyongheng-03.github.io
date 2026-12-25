@@ -46,7 +46,7 @@
         <div class="profile-name"><h1 id="profile-name">Yongheng Li</h1></div>
         <p>I am a master’s student in Artificial Intelligence at <a class="university-link" href="https://www.ynu.edu.cn/"><img src="./assets/ynu-emblem.png" width="24" height="24" alt="">Yunnan University</a>. My research spans <a href="#research-heading">spatial transcriptomics</a> and <a href="#embodied-heading">embodied AI</a>.</p>
         <p>In spatial transcriptomics, I work on methods for identifying cell types, tracing cell boundaries, and generating spatial gene expression from histology images.</p>
-        <p>My current projects include <a href="#paper-tracest" data-show-paper>TraceST</a>, <a href="#paper-hinge" data-show-paper>HINGE</a>, and <a href="#paper-spacut" data-show-paper>SpaCut</a>. I also have two embodied AI preprints coming to arXiv.</p>
+        <p>My current projects include <a href="#paper-tracest" data-show-paper>TraceST</a>, <a href="#paper-hinge" data-show-paper>HINGE</a>, and <a href="#paper-spacut" data-show-paper>SpaCut</a>. In embodied AI, I work on <a href="#paper-embodied">action history for robot manipulation</a> and <a href="#paper-topojev">TopoJev</a> for vision-and-language navigation.</p>
       </div>
     </section>
 
@@ -79,6 +79,7 @@
           </a>
           <div class="paper-body">
             <h3><a href="https://github.com/wenwenmin/TraceST">TraceST: Reference-Conditioned Style Transfer with Trust-Guided Label Curation for Single-Cell Spatial Transcriptomics Annotation</a> <span class="venue">AAAI 2027</span></h3>
+            <p class="paper-authors"><strong>Yongheng Li</strong>, Wenwen Min, Yupeng Song</p>
             <p class="paper-note">Venue listed in the project’s citation.</p>
             <p>Transfers cell-type labels from single-cell references to spatial data using reference-conditioned style transfer and neighborhood evidence.</p>
             <div class="paper-links">
@@ -174,9 +175,15 @@
           <span class="arrow" aria-hidden="true">↖</span>
         </a></li>
         <li class="hover-row"><a href="#paper-embodied">
-          <span class="project-identity"><img src="./assets/art/embodied-framework.webp" alt=""><span class="project-title">History-Conditioned VLA</span></span>
-          <span class="project-topic">Embodied AI</span>
-          <span class="project-venue">arXiv forthcoming</span>
+          <span class="project-identity"><img src="./assets/art/vla-fig1.png" alt=""><span class="project-title">Adaptive Action-History Conditioning</span></span>
+          <span class="project-topic">Robot manipulation</span>
+          <span class="project-venue">Upcoming</span>
+          <span class="arrow" aria-hidden="true">↘</span>
+        </a></li>
+        <li class="hover-row"><a href="#paper-topojev">
+          <span class="project-identity"><img src="./assets/art/topojev-framework.webp" alt=""><span class="project-title">TopoJev</span></span>
+          <span class="project-topic">Vision-and-language navigation</span>
+          <span class="project-venue">GitHub</span>
           <span class="arrow" aria-hidden="true">↘</span>
         </a></li>
       </ul>
@@ -188,17 +195,29 @@
       </div>
       <div class="embodied-papers">
         <article class="paper-row hover-row" id="paper-embodied">
-          <a class="paper-figure" href="./assets/art/embodied-framework.webp" data-figure data-figure-title="History-Conditioned VLA framework" aria-label="Enlarge the History-Conditioned VLA framework">
-            <img src="./assets/art/embodied-framework.webp" width="2560" height="1440" alt="Overall flow-based VLA architecture and a detailed view of its history-conditioned gated residual adapter">
+          <a class="paper-figure" href="./assets/art/vla-fig1.png" data-figure data-figure-title="Adaptive Action-History Conditioning Figure 1" aria-label="Enlarge Figure 1 for Adaptive Action-History Conditioning">
+            <img src="./assets/art/vla-fig1.png" width="3393" height="1131" alt="A robot arm placing a red cube into a container, with a timeline showing how past actions and the current observation guide future actions">
             <span aria-hidden="true">⤢</span>
           </a>
           <div class="paper-body">
-            <h3>History-Conditioned Gated Residual Adaptation for Flow-Based VLA <span class="venue">arXiv forthcoming</span></h3>
-            <p>Uses a history encoder and a gated residual adapter to condition a flow-based vision-language-action model on executed actions.</p>
+            <h3>Adaptive Action-History Conditioning for Flow-Matching Vision-Language-Action Policies <span class="venue">arXiv forthcoming</span></h3>
+            <p>Uses a learned gate to adjust how much the robot relies on incomplete or noisy past actions when predicting what to do next.</p>
             <!-- Add the arXiv abstract link here when the preprint is public. -->
           </div>
         </article>
-        <p class="embodied-note">A second embodied AI preprint is also forthcoming on arXiv.</p>
+        <article class="paper-row hover-row" id="paper-topojev">
+          <a class="paper-figure" href="./assets/art/topojev-framework.webp" data-figure data-figure-title="TopoJev framework" aria-label="Enlarge the TopoJev framework">
+            <img src="./assets/art/topojev-framework.webp" width="3200" height="1749" alt="TopoJev navigation framework showing global node selection, RouteSkills, and movement validation in an indoor scene">
+            <span aria-hidden="true">⤢</span>
+          </a>
+          <div class="paper-body">
+            <h3><a href="https://github.com/shannanshouyin/TopoJev">TopoJev: A Training-Free Agent Harness for Embodied Navigation via Jev-Inspired Node Selection</a></h3>
+            <p>Follows natural-language instructions in continuous environments using an online topological map and panoramic or single-view RGB-D observations.</p>
+            <div class="paper-links">
+              <a href="https://github.com/shannanshouyin/TopoJev">Code <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
   </main>

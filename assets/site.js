@@ -75,7 +75,7 @@ scheduleScrollUpdate();
 
 const filterGroup = document.querySelector(".paper-filters");
 const filterButtons = [...filterGroup.querySelectorAll("button")];
-const papers = [...document.querySelectorAll(".paper-row")];
+const papers = [...document.querySelectorAll(".publication-list .paper-row")];
 const paperStatus = document.getElementById("paper-status");
 
 function filterPapers(topic) {

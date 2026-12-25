@@ -391,7 +391,6 @@ h2, article[id], #about, #experience { scroll-margin-top: var(--anchor-offset); 
 .arrow { color: var(--link); transition: transform .2s var(--ease); }
 .project-list a:is(:hover,:focus-visible) .arrow { transform: scale(1.2); }
 .embodied { margin-bottom: 39px; }
-.embodied-note { margin-top: 10px; color: var(--muted); font-size: 13px; }
 
 .landscape-footer {
   position: relative;
